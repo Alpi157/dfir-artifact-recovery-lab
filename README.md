@@ -21,7 +21,7 @@ This project demonstrates practical DFIR (Digital Forensics and Incident Respons
 
 ## Repository Contents
 
-- `Forensics_investigation.pdf` — Full write-up of investigation methodology and findings (this README is based on it).
+- `Digital forensics project.pdf` — Full write-up of investigation methodology and findings (this README is based on it).
 
 ---
 
